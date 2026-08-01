@@ -8,17 +8,17 @@ Legend: `[ ]` not started · `[~]` in progress · `[x]` done
 
 | Unit | Notes | Flashcards | Questions | Revised |
 |---|---|---|---|---|
-| I — Foundations & Forensic Photography | [x] | [ ] | [ ] | [ ] |
-| II — Law, CJS, Report Writing, Testimony | [x] | [ ] | [ ] | [ ] |
-| III — Crime, Psychology & Investigative Techniques | [x] | [ ] | [ ] | [ ] |
-| IV — Lab Management & Forensic Statistics | [x] | [ ] | [ ] | [ ] |
+| I — Foundations & Forensic Photography | [x] | [x] | [x] | [ ] |
+| II — Law, CJS, Report Writing, Testimony | [x] | [x] | [x] | [ ] |
+| III — Crime, Psychology & Investigative Techniques | [x] | [x] | [x] | [ ] |
+| IV — Lab Management & Forensic Statistics | [x] | [x] | [x] | [ ] |
 
 ### FSMS SI-2 — Instrumental Techniques
 
 | Unit | Notes | Flashcards | Questions | Revised |
 |---|---|---|---|---|
-| I — Basics of Instrumentation | [x] | [ ] | [ ] | [ ] |
-| II — Spectroscopic Techniques | [x] | [ ] | [ ] | [ ] |
+| I — Basics of Instrumentation | [x] | [x] | [x] | [ ] |
+| II — Spectroscopic Techniques | [x] | [x] | [x] | [ ] |
 | III — Chromatography & Hyphenated Techniques | [x] | [ ] | [ ] | [ ] |
 | IV — Biochemical Analysis & Microscopy | [x] | [ ] | [ ] | [ ] |
 
