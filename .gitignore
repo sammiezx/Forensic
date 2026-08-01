@@ -1,0 +1,9 @@
+# Generated site output
+_site/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
