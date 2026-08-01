@@ -88,6 +88,12 @@ def inline(text: str) -> str:
 TASK = re.compile(r"^\[([ xX~])\]\s*")
 
 
+def split_row(line: str) -> list[str]:
+    """Split a table row on unescaped pipes; `\\|` is a literal pipe in a cell."""
+    cells = line.strip().strip("|").replace("\\|", "\x01").split("|")
+    return [c.strip().replace("\x01", "|") for c in cells]
+
+
 class Renderer:
     """Block-level markdown renderer. Tracks headings and checkbox count."""
 
@@ -180,11 +186,11 @@ class Renderer:
             if stripped.startswith("|") and i + 1 < n and re.fullmatch(
                 r"\|[\s:|-]+\|", lines[i + 1].strip()
             ):
-                header = [c.strip() for c in stripped.strip("|").split("|")]
+                header = split_row(stripped)
                 i += 2
                 rows: list[list[str]] = []
                 while i < n and lines[i].strip().startswith("|"):
-                    rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")])
+                    rows.append(split_row(lines[i].strip()))
                     i += 1
                 head = "".join(f"<th>{self.cell(c)}</th>" for c in header)
                 body = "".join(
