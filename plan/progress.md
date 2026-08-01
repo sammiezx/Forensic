@@ -19,53 +19,53 @@ Legend: `[ ]` not started · `[~]` in progress · `[x]` done
 |---|---|---|---|---|
 | I — Basics of Instrumentation | [x] | [x] | [x] | [ ] |
 | II — Spectroscopic Techniques | [x] | [x] | [x] | [ ] |
-| III — Chromatography & Hyphenated Techniques | [x] | [ ] | [ ] | [ ] |
-| IV — Biochemical Analysis & Microscopy | [x] | [ ] | [ ] | [ ] |
+| III — Chromatography & Hyphenated Techniques | [x] | [x] | [x] | [ ] |
+| IV — Biochemical Analysis & Microscopy | [x] | [x] | [x] | [ ] |
 
 ### FSMS SI-3 — Crime Scene Management and Forensic Evidences
 
 | Unit | Notes | Flashcards | Questions | Revised |
 |---|---|---|---|---|
-| I — Crime Scene Management & Physical Evidence | [x] | [ ] | [ ] | [ ] |
-| II — Glass, Paint, Soil, Lip & Ear Prints | [x] | [ ] | [ ] | [ ] |
-| III — Marks & Impression Evidence | [x] | [ ] | [ ] | [ ] |
-| IV — Fibres, Gemology & Restoration of Marks | [x] | [ ] | [ ] | [ ] |
+| I — Crime Scene Management & Physical Evidence | [x] | [x] | [x] | [ ] |
+| II — Glass, Paint, Soil, Lip & Ear Prints | [x] | [x] | [x] | [ ] |
+| III — Marks & Impression Evidence | [x] | [x] | [x] | [ ] |
+| IV — Fibres, Gemology & Restoration of Marks | [x] | [x] | [x] | [ ] |
 
 ### FSMS SI-4 — Fingerprints and Questioned Documents
 
 | Unit | Notes | Flashcards | Questions | Revised |
 |---|---|---|---|---|
-| I — Introduction to Fingerprint Science | [x] | [ ] | [ ] | [ ] |
-| II — Introduction to Document Examination | [x] | [ ] | [ ] | [ ] |
-| III — Fingerprint Classification Techniques | [x] | [ ] | [ ] | [ ] |
-| IV — Advanced Document Examination | [x] | [ ] | [ ] | [ ] |
+| I — Introduction to Fingerprint Science | [x] | [x] | [x] | [ ] |
+| II — Introduction to Document Examination | [x] | [x] | [x] | [ ] |
+| III — Fingerprint Classification Techniques | [x] | [x] | [x] | [ ] |
+| IV — Advanced Document Examination | [x] | [x] | [x] | [ ] |
 
 ### FSMS SI-5 — Forensic Biology and Anthropology
 
 | Unit | Notes | Flashcards | Questions | Revised |
 |---|---|---|---|---|
-| I — Fundamentals, Hair & Diatoms | [x] | [ ] | [ ] | [ ] |
-| II — Classical Genetics | [x] | [ ] | [ ] | [ ] |
-| III — Wildlife Forensics, Entomology & Palynology | [x] | [ ] | [ ] | [ ] |
-| IV — Anthropology, Odontology & DVI | [x] | [ ] | [ ] | [ ] |
+| I — Fundamentals, Hair & Diatoms | [x] | [x] | [x] | [ ] |
+| II — Classical Genetics | [x] | [x] | [x] | [ ] |
+| III — Wildlife Forensics, Entomology & Palynology | [x] | [x] | [x] | [ ] |
+| IV — Anthropology, Odontology & DVI | [x] | [x] | [x] | [ ] |
 
 ### Laboratory Courses
 
 | Course | Group | Experiments written | Record completed |
 |---|---|---|---|
-| LC1 | P2 — Instrumental Techniques | 0 / 10 | [ ] |
-| LC1 | P3 — Crime Scene Management | 0 / 10 | [ ] |
-| LC2 | P4 — Fingerprints & QD | 0 / 12 | [ ] |
-| LC2 | P5 — Forensic Biology & Anthropology | 0 / 10 | [ ] |
+| LC1 | P2 — Instrumental Techniques | **10 / 10** | [ ] |
+| LC1 | P3 — Crime Scene Management | **10 / 10** | [ ] |
+| LC2 | P4 — Fingerprints & QD | **12 / 12** | [ ] |
+| LC2 | P5 — Forensic Biology & Anthropology | **10 / 10** | [ ] |
 
 ## Build phases
 
 - [x] **Phase 1 — Project setup**: directory structure, syllabus extraction, plan, tracker
-- [ ] **Phase 2 — Course briefs**: per-subject topic maps, concept dependency ordering, high-yield flagging
+- [x] **Phase 2 — Course briefs**: unit maps and evaluation schemes in each course README; high-yield topics flagged in the exam-note callout at the top of every unit
 - [x] **Phase 3 — Unit notes**: full study notes for all 20 theory units
-- [ ] **Phase 4 — Active recall**: flashcard decks + practice question banks with answer keys
-- [ ] **Phase 5 — Lab manual**: 42 experiment write-ups with viva questions
-- [ ] **Phase 6 — Revision pack**: one-page unit summaries, formula/section cheat-sheets, mock papers
+- [x] **Phase 4 — Active recall**: flashcard decks + practice question banks with answer keys
+- [x] **Phase 5 — Lab manual**: 42 experiment write-ups with viva questions
+- [x] **Phase 6 — Revision pack**: one-page unit summaries, formula/section cheat-sheets, mock papers
 
 ## Assessment log
 

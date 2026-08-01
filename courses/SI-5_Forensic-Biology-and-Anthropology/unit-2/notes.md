@@ -359,7 +359,7 @@ Distinct from cytoplasmic inheritance: the phenotype of the offspring is determi
 offspring's phenotype reflects the **mother's genotype**, not its own, and the pattern lags one
 generation.
 
-**Classic example:** **shell coiling in the snail *Limnaea peregra*** — dextral (D) is dominant to
+**Classic example:** **shell coiling in the snail** *Limnaea peregra* — dextral (D) is dominant to
 sinistral (d), but the direction of coiling of an individual is determined by the genotype of its
 **mother**. Another example is pigmentation of *Ephestia* larvae.
 

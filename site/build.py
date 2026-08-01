@@ -59,6 +59,8 @@ def rewrite_link(url: str) -> str:
 
 CODE_SPAN = re.compile(r"`([^`]+)`")
 LINK = re.compile(r"\[([^\]]*)\]\(([^)\s]+)\)")
+ESCAPED = re.compile(r"\\([*_`|\\])")
+BOLD_ITALIC = re.compile(r"\*\*\*(?=\S)(.+?)(?<=\S)\*\*\*")
 BOLD = re.compile(r"\*\*(?=\S)(.+?)(?<=\S)\*\*")
 ITALIC_STAR = re.compile(r"(?<![\*\w])\*(?=\S)([^*]+?)(?<=\S)\*(?![\*\w])")
 ITALIC_US = re.compile(r"(?<![\w`_])_(?=\S)([^_]+?)(?<=\S)_(?![\w_])")
@@ -73,13 +75,25 @@ def inline(text: str) -> str:
         return f"\x00CODE{len(spans) - 1}\x00"
 
     text = CODE_SPAN.sub(stash, text)
+
+    # Backslash-escaped punctuation is literal — hide it from the emphasis passes.
+    escapes: list[str] = []
+
+    def hide(m: re.Match) -> str:
+        escapes.append(m.group(1))
+        return f"\x02ESC{len(escapes) - 1}\x02"
+
+    text = ESCAPED.sub(hide, text)
     text = esc(text)
     text = LINK.sub(
         lambda m: f'<a href="{rewrite_link(m.group(2))}">{m.group(1)}</a>', text
     )
+    text = BOLD_ITALIC.sub(r"<strong><em>\1</em></strong>", text)
     text = BOLD.sub(r"<strong>\1</strong>", text)
     text = ITALIC_STAR.sub(r"<em>\1</em>", text)
     text = ITALIC_US.sub(r"<em>\1</em>", text)
+    for i, ch in enumerate(escapes):
+        text = text.replace(f"\x02ESC{i}\x02", esc(ch))
     for i, span in enumerate(spans):
         text = text.replace(f"\x00CODE{i}\x00", f"<code>{span}</code>")
     return text
@@ -372,6 +386,8 @@ def discover() -> list[dict]:
                     f"{pset.upper()} · Experiment {int(num)}",
                 )
 
+    add("revision/cheat-sheets.md", "Revision", label="Cheat Sheets")
+    add("revision/mock-papers.md", "Revision", label="Mock Papers")
     add("resources/reference-books.md", "Resources", label="Reference Books")
     return pages
 

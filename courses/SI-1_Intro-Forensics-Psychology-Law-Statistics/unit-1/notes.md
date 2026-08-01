@@ -302,8 +302,8 @@ exhibit.** Key obligations:
 **Cautionary cases:** the **Madrid train bombing fingerprint misidentification (Brandon Mayfield,
 2004)**, a textbook demonstration of confirmation bias in fingerprint comparison; and the
 **Fred Zain** and **Annie Dookhan** scandals in the USA, where fabricated results overturned
-thousands of convictions. The **2009 NAS Report, *Strengthening Forensic Science in the United
-States***, is the standard reference criticising the scientific foundations and standardisation
+thousands of convictions. The **2009 NAS Report**, *Strengthening Forensic Science in the United
+States*, is the standard reference criticising the scientific foundations and standardisation
 of several pattern-evidence disciplines.
 
 ---

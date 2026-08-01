@@ -330,10 +330,10 @@ from an occupied to an unoccupied orbital.
 
 | Transition | Energy / λ | Occurs in | Example |
 |---|---|---|---|
-| **σ → σ*** | < 150 nm (vacuum UV) | Saturated hydrocarbons | Methane, ethane — not useful analytically |
-| **n → σ*** | 150–250 nm | Saturated compounds with lone pairs | Alcohols, ethers, amines, halides |
-| **π → π*** | 200–700 nm, **high ε** | Unsaturated systems | Alkenes, aromatics, carbonyls — the analytically useful band |
-| **n → π*** | 250–600 nm, **low ε** (forbidden) | C=O, C=N, N=O | Ketones near 280 nm |
+| **σ → σ\*** | < 150 nm (vacuum UV) | Saturated hydrocarbons | Methane, ethane — not useful analytically |
+| **n → σ\*** | 150–250 nm | Saturated compounds with lone pairs | Alcohols, ethers, amines, halides |
+| **π → π\*** | 200–700 nm, **high ε** | Unsaturated systems | Alkenes, aromatics, carbonyls — the analytically useful band |
+| **n → π\*** | 250–600 nm, **low ε** (forbidden) | C=O, C=N, N=O | Ketones near 280 nm |
 
 ### 9.2 Terms you must define
 
