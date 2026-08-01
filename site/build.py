@@ -435,7 +435,7 @@ PAGE = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} · {site_title}</title>
+<title>{head_title}</title>
 <meta name="description" content="{description}">
 <link rel="stylesheet" href="{rel_root}assets/style.css">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>&#128301;</text></svg>">
@@ -615,6 +615,11 @@ def build() -> None:
         dest.write_text(
             PAGE.format(
                 title=page["title"],
+                head_title=(
+                    page["title"]
+                    if SITE_TITLE.lower() in page["title"].lower()
+                    else f'{page["title"]} · {SITE_TITLE}'
+                ),
                 site_title=SITE_TITLE,
                 site_subtitle=SITE_SUBTITLE,
                 description=esc(page["text"][:160]),
