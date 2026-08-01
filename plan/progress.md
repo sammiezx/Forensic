@@ -62,7 +62,7 @@ Legend: `[ ]` not started · `[~]` in progress · `[x]` done
 
 - [x] **Phase 1 — Project setup**: directory structure, syllabus extraction, plan, tracker
 - [ ] **Phase 2 — Course briefs**: per-subject topic maps, concept dependency ordering, high-yield flagging
-- [ ] **Phase 3 — Unit notes**: full study notes for all 20 theory units
+- [x] **Phase 3 — Unit notes**: full study notes for all 20 theory units
 - [ ] **Phase 4 — Active recall**: flashcard decks + practice question banks with answer keys
 - [ ] **Phase 5 — Lab manual**: 42 experiment write-ups with viva questions
 - [ ] **Phase 6 — Revision pack**: one-page unit summaries, formula/section cheat-sheets, mock papers
