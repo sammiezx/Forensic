@@ -27,10 +27,8 @@ jobs:
       - name: Build site
         run: python3 site/build.py
 
+      # Requires Settings → Pages → Source: "GitHub Actions" (one-time, by the repo owner).
       - uses: actions/configure-pages@v5
-        with:
-          # Turns Pages on for the repo automatically on the first run.
-          enablement: true
 
       - uses: actions/upload-pages-artifact@v3
         with:
