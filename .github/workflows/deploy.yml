@@ -28,6 +28,9 @@ jobs:
         run: python3 site/build.py
 
       - uses: actions/configure-pages@v5
+        with:
+          # Turns Pages on for the repo automatically on the first run.
+          enablement: true
 
       - uses: actions/upload-pages-artifact@v3
         with:
