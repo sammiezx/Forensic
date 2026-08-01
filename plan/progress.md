@@ -8,46 +8,46 @@ Legend: `[ ]` not started · `[~]` in progress · `[x]` done
 
 | Unit | Notes | Flashcards | Questions | Revised |
 |---|---|---|---|---|
-| I — Foundations & Forensic Photography | [ ] | [ ] | [ ] | [ ] |
-| II — Law, CJS, Report Writing, Testimony | [ ] | [ ] | [ ] | [ ] |
-| III — Crime, Psychology & Investigative Techniques | [ ] | [ ] | [ ] | [ ] |
-| IV — Lab Management & Forensic Statistics | [ ] | [ ] | [ ] | [ ] |
+| I — Foundations & Forensic Photography | [x] | [ ] | [ ] | [ ] |
+| II — Law, CJS, Report Writing, Testimony | [x] | [ ] | [ ] | [ ] |
+| III — Crime, Psychology & Investigative Techniques | [x] | [ ] | [ ] | [ ] |
+| IV — Lab Management & Forensic Statistics | [x] | [ ] | [ ] | [ ] |
 
 ### FSMS SI-2 — Instrumental Techniques
 
 | Unit | Notes | Flashcards | Questions | Revised |
 |---|---|---|---|---|
-| I — Basics of Instrumentation | [ ] | [ ] | [ ] | [ ] |
-| II — Spectroscopic Techniques | [ ] | [ ] | [ ] | [ ] |
-| III — Chromatography & Hyphenated Techniques | [ ] | [ ] | [ ] | [ ] |
-| IV — Biochemical Analysis & Microscopy | [ ] | [ ] | [ ] | [ ] |
+| I — Basics of Instrumentation | [x] | [ ] | [ ] | [ ] |
+| II — Spectroscopic Techniques | [x] | [ ] | [ ] | [ ] |
+| III — Chromatography & Hyphenated Techniques | [x] | [ ] | [ ] | [ ] |
+| IV — Biochemical Analysis & Microscopy | [x] | [ ] | [ ] | [ ] |
 
 ### FSMS SI-3 — Crime Scene Management and Forensic Evidences
 
 | Unit | Notes | Flashcards | Questions | Revised |
 |---|---|---|---|---|
-| I — Crime Scene Management & Physical Evidence | [ ] | [ ] | [ ] | [ ] |
-| II — Glass, Paint, Soil, Lip & Ear Prints | [ ] | [ ] | [ ] | [ ] |
-| III — Marks & Impression Evidence | [ ] | [ ] | [ ] | [ ] |
-| IV — Fibres, Gemology & Restoration of Marks | [ ] | [ ] | [ ] | [ ] |
+| I — Crime Scene Management & Physical Evidence | [x] | [ ] | [ ] | [ ] |
+| II — Glass, Paint, Soil, Lip & Ear Prints | [x] | [ ] | [ ] | [ ] |
+| III — Marks & Impression Evidence | [x] | [ ] | [ ] | [ ] |
+| IV — Fibres, Gemology & Restoration of Marks | [x] | [ ] | [ ] | [ ] |
 
 ### FSMS SI-4 — Fingerprints and Questioned Documents
 
 | Unit | Notes | Flashcards | Questions | Revised |
 |---|---|---|---|---|
-| I — Introduction to Fingerprint Science | [ ] | [ ] | [ ] | [ ] |
-| II — Introduction to Document Examination | [ ] | [ ] | [ ] | [ ] |
-| III — Fingerprint Classification Techniques | [ ] | [ ] | [ ] | [ ] |
-| IV — Advanced Document Examination | [ ] | [ ] | [ ] | [ ] |
+| I — Introduction to Fingerprint Science | [x] | [ ] | [ ] | [ ] |
+| II — Introduction to Document Examination | [x] | [ ] | [ ] | [ ] |
+| III — Fingerprint Classification Techniques | [x] | [ ] | [ ] | [ ] |
+| IV — Advanced Document Examination | [x] | [ ] | [ ] | [ ] |
 
 ### FSMS SI-5 — Forensic Biology and Anthropology
 
 | Unit | Notes | Flashcards | Questions | Revised |
 |---|---|---|---|---|
-| I — Fundamentals, Hair & Diatoms | [ ] | [ ] | [ ] | [ ] |
-| II — Classical Genetics | [ ] | [ ] | [ ] | [ ] |
-| III — Wildlife Forensics, Entomology & Palynology | [ ] | [ ] | [ ] | [ ] |
-| IV — Anthropology, Odontology & DVI | [ ] | [ ] | [ ] | [ ] |
+| I — Fundamentals, Hair & Diatoms | [x] | [ ] | [ ] | [ ] |
+| II — Classical Genetics | [x] | [ ] | [ ] | [ ] |
+| III — Wildlife Forensics, Entomology & Palynology | [x] | [ ] | [ ] | [ ] |
+| IV — Anthropology, Odontology & DVI | [x] | [ ] | [ ] | [ ] |
 
 ### Laboratory Courses
 
